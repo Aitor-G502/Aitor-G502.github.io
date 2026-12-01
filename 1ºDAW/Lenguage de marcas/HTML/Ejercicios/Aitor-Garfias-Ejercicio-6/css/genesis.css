@@ -72,6 +72,7 @@ a:visited {
 a:hover {
   color: white;
   text-decoration: underline;
+  font-size: 22px;
 }
 
 a:active {
@@ -96,4 +97,9 @@ p {
 }
 section{
   margin: 10px;
+}
+
+.instalaciones{
+  width: 40%;
+  height: 40%
 }
