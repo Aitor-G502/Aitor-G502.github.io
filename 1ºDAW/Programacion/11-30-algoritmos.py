@@ -10,9 +10,10 @@ element = int(input("Introduce un numero entero: "))
 while index2 < len(lista2):
     if element != lista2[index2]:
         print(f'{element} no esta el la lista {lista2} en el indice {index2}')
-        break
+        
     else:
         print(f'{element} esta en la lista {lista2} en el indice {index2}')
+        break
     index2 += 1
 # 2n exercici del dia 30-11-2026 (a classe o a casa si no s'ha assistit a les sessions d'avui)
 # Reescriu l'algoritme de cerca dicotòmica de forma recursiva, dona-li el nom de dico_recurs a la funció.
@@ -41,3 +42,5 @@ else:
         print(f'El elemento {elemABusc} se encuentra en el índice {indPrinc} de {lista}.')
     else:
         print(f'El elemento {elemABusc} no se encuentra en la {lista}.')
+
+
