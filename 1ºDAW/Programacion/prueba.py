@@ -10,7 +10,7 @@
 5 %%%% 5 %%% 5 %% 5 % 5
 
 '''
-
+'''
 numero_2 = int(input("Introduce un numero entero: "))
 indice = numero_2
 
@@ -31,7 +31,7 @@ while indice >= 1:
             i -= 1
         print(linea)
     indice -= 1
-
+'''
 
 '''
     1 2 2 2 2 2 2 2 2 2 2 1
@@ -44,7 +44,7 @@ while indice >= 1:
 
 '''
 
-
+'''
 numero = int(input("Introduce un numero entero: "))
 palabra = input("Introduce una palabra: ")
 
@@ -75,5 +75,12 @@ while fila <= 2 * numero - 1:
         n -= 1
 
     print(linea)
-    fila += 1
+    fila += 1 '''
 
+import re
+
+texto = "Hola123 Mundo456 Python789"
+
+resultado = re.sub(r"\d+", "", texto)
+
+print(resultado)
