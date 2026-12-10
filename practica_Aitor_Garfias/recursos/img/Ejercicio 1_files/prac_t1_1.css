@@ -1,0 +1,77 @@
+*{
+    box-sizing: border-box;
+    text-align: center;
+}
+
+
+.Ej1_div2 {
+    margin: 50px 55px 50px 550px
+}
+
+header {
+  position: relative;
+  width: 100h;
+  height: 15vh;
+  background-color: lightgray;
+  border: 3px solid black;
+  text-align: center;
+}
+
+header:hover {
+  background-color: pink;
+}
+
+nav {
+  position: relative;
+  width: 25%;
+  height: 70vh;
+  float: left;
+  background-color: lightgray;
+  border: 3px solid black;
+}
+
+nav:hover {
+  background-color: black;
+  color: white;
+}
+
+main {
+  position: relative;
+  width: 50%;
+  height: 70vh;
+  float: left;
+  background-color: lightgray;
+  border: 3px solid black;
+}
+
+main:hover {
+  background-color: beige;
+}
+
+aside {
+    position: relative;
+    width: 25%;
+    height: 70vh;
+    float: right;
+    background-color: lightgray;
+    border: 3px solid black;
+}
+
+aside:hover {
+    background-color: blue;
+    color: white;
+}
+
+footer {
+  width: 100h;
+  height: 15vh;
+  background-color: lightgray;
+  border: 3px solid black;
+  clear: both;
+  text-align: center;
+}
+
+footer:hover {
+  background-color: indianred;
+  border: 3px solid black;
+}
