@@ -1,5 +1,58 @@
 *{
     box-sizing: border-box;
     text-align: center;
-    background-color: lightgray
+
+}
+
+body {
+    background-color: lightgray;
+}
+
+.enlaces {
+    position: relative;
+    float: left;
+    height: 100px;
+    width: 50px;
+    text-align: center;
+    margin: 50px 100px 0px 0px;
+}
+
+a:hover {
+    font-size: 20px;
+}
+
+.ej1{
+    blackground-color: orange;
+    margin: 0 10px 100px
+}
+
+.ej2{
+    blackground-color: green;
+    margin: 0 10px 100px
+}
+
+.ej3{
+    blackground-color: beige;
+    margin: 0 10px 100px
+}
+
+.ej4{
+    blackground-color: darkcyan;
+    margin: 0 10px 100px
+}
+
+.orange {
+    blackground-color: orange;
+}
+
+.green {
+    blackground-color: green;
+}
+
+.beige {
+    blackground-color: beige;
+}
+
+.darkcyan {
+    blackground-color: darkcyan;
 }
