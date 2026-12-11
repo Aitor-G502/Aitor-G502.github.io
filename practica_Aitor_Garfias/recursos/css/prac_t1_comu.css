@@ -17,9 +17,20 @@ body {
     margin: 50px 100px 0px 0px;
 }
 
+a{
+    text-decoration: none;
+    color: black;
+}
+
 a:hover {
     font-size: 20px;
+    text-decoration: none;
 }
+
+a:active {
+    color: white;
+}
+
 
 .ej1{
     blackground-color: orange;
@@ -55,4 +66,15 @@ a:hover {
 
 .darkcyan {
     blackground-color: darkcyan;
+}
+
+.rectangulo {
+    margin: 22px;
+    position: relative;
+    float: right;
+    height: 80vh;
+    width: 180vh;
+    background-color: white;
+    border: 3px solid black;
+    padding: 20px;
 }
