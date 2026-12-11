@@ -91,7 +91,7 @@
 }
 
 .uno2 { 
-    grid-area: 1 / 1; 
+    grid-area: 1 / 1;
 }
 .dos2 { 
     grid-area: 1 / 2; 
@@ -103,8 +103,21 @@
     grid-area: 2 / 2; 
 }
 
-.uno2:hover {
-    background-image: url("recursos/img/perrete.png");
-    background-size: cover;
-    background-position: center;
+img {
+    height: 100px;
+    width: 100px;
+    opacity: 0;
+}
+
+.uno2:hover , img:hover{
+    opacity:1;
+}
+.dos2:hover , img:hover{
+    opacity:1;
+}
+.tres2:hover , img:hover{
+    opacity:1;
+}
+.cuatro2:hover , img:hover{
+    opacity:1;
 }
