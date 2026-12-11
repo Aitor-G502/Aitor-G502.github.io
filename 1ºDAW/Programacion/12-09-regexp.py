@@ -9,7 +9,7 @@ però no pot estar al final o al principi d'aquest nom i no pot ser doble.
 Per exemple ...@janders-janders.com és permès, pero ...@janders-.com o ...@janders--janders.com no ho estaria.
 '''
 
-email = r'^.*[a-z][A-Z]{1,20}.*[\-\_\@\.][^ñçáéíóúàèìòùÑÇÁÈÌÒÙÁÉÍÓÚ]\-{1}$'
+email = r'^(?=.*[a-z][A-Z]{1,20}.*)(?=[\-\_\@\.])[^ñçáéíóúàèìòùÑÇÁÈÌÒÙÁÉÍÓÚ]\-{1}$'
 
 patronemail = re.compile(email)
 
@@ -19,3 +19,9 @@ if patronemail.match(introemail):
     print("Tu email es correcto")
 else:
     print("Tu email no es correcto")
+
+
+# correccion
+
+regexEmail = r'^[a-zA-Z_\-]{1,20}@'
+regexEmail += r'([a-z]+(-[a-z]+)*\.)+[a-z]+$'

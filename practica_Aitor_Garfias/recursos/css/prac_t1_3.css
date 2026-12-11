@@ -1,3 +1,9 @@
+#fondo {
+  background-color: beige;
+  height: 100vh;
+  width: 199vh;
+}
+
 .rectangulo {
     display: grid;
     grid-template-columns: 500px 500px;
@@ -29,34 +35,11 @@
     float: left;
 }
 
-.uno { 
-    grid-area: 1 / 1 / 2 / 2; 
-}
-.dos { 
-    grid-area: 1 / 2 / 2 / 3; 
-}
-.tres { 
-    grid-area: 1 / 3 / 2 / 4; 
-}
+
 
 .cuatro { 
     grid-area: 2 / 1 / 5 / 3; 
 }
-
-.cinco { 
-    grid-area: 2 / 3 / 3 / 4; 
-}
-.seis { 
-    grid-area: 3 / 3 / 4 / 4; 
-}
-
-.siete { 
-    grid-area: 5 / 1 / 6 / 2; 
-}
-.ocho { 
-    grid-area: 5 / 2 / 6 / 3; 
-}
-
 .nueve { 
     grid-area: 4 / 3 / 6 / 4; 
 }
@@ -120,4 +103,59 @@ img {
 }
 .cuatro2:hover , img:hover{
     opacity:1;
+}
+
+.rectangulo2 {
+    display: grid;
+    height: 42vh;
+    width: 335%;
+    background-color: white;
+    border: 3px solid black;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+}
+
+.fila{
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    grid-template-rows: 1fr;
+    grid-template-columns: 1fr 2fr 3fr 4fr 5fr;
+}
+
+
+.column1 , .column2 ,.column3 , .column4 , .column5 {
+    background-color: red;
+    border: 3px solid black;
+    height: 100%;
+    width: 100%;
+}
+
+.column1:hover , .column2:hover , .column3:hover , .column4:hover , .column5:hover {
+    grid-area: 1/1/1/1; 
+}
+
+.rojo {
+    background-color: red;
+    height: 100%;
+    width: 100%;
+}
+
+.rojo:hover {
+    display: grid;
+    grid-area: 1/1/2/6;
+    background-color: green;
+
+}
+
+.verde {
+    background-color: green;
+    height: 100%;
+    width: 100%;  
+}
+
+.verde:hover{
+    display: grid;
+    grid-area: 1/1/2/6;
+    background-color: red;
 }
